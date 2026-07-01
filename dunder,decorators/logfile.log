@@ -1,0 +1,46 @@
+2026-04-15 17:07:05,710 - INFO - User selected option: 4
+2026-04-15 17:07:09,112 - ERROR - Display failed - account not found: amulya
+2026-04-15 17:07:13,709 - INFO - User selected option: 1
+2026-04-15 17:07:19,389 - INFO - Creating BankAccount instance for amulya with balance 5000
+2026-04-15 17:07:19,390 - INFO - Account created for amulya with balance 5000
+2026-04-15 17:07:23,307 - INFO - User selected option: 4
+2026-04-15 17:07:26,097 - INFO - Display requested for account: amulya
+2026-04-15 17:07:53,087 - INFO - User selected option: 5
+2026-04-15 17:07:53,087 - INFO - User exited the application
+2026-04-15 17:07:53,092 - INFO - BankAccount instance for amulya is being deleted
+2026-04-15 17:09:04,901 - INFO - User selected option: 4
+2026-04-15 17:09:07,659 - ERROR - Display failed - account not found: amulya
+2026-04-15 17:09:13,534 - INFO - User selected option: 5
+2026-04-15 17:09:13,535 - INFO - User exited the application
+2026-04-15 17:20:17,478 - INFO - User selected option: 1
+2026-04-15 17:20:23,879 - INFO - Creating BankAccount instance for amulya with balance 3000
+2026-04-15 17:20:23,880 - INFO - Account created for amulya with balance 3000
+2026-04-15 17:20:32,904 - INFO - User selected option: 6
+2026-04-15 17:20:37,527 - ERROR - Comparison failed due to missing account
+2026-04-15 17:20:45,223 - INFO - User selected option: 1
+2026-04-15 17:20:52,324 - INFO - Creating BankAccount instance for amul with balance 2000
+2026-04-15 17:20:52,324 - INFO - Account created for amul with balance 2000
+2026-04-15 17:20:55,865 - INFO - User selected option: 6
+2026-04-15 17:21:05,300 - INFO - Compared accounts amulya and amul
+2026-04-15 17:21:11,327 - INFO - User selected option: 7
+2026-04-15 17:21:16,153 - INFO - Total balance calculated for amulya and amul
+2026-04-15 17:21:22,648 - INFO - User selected option: 4
+2026-04-15 17:21:24,420 - INFO - Display requested for account: amul
+2026-04-15 17:21:28,345 - INFO - User selected option: 2
+2026-04-15 17:21:35,225 - INFO - Deposit requested by amul for amount 300
+2026-04-15 17:21:35,225 - INFO - deposit started
+2026-04-15 17:21:35,226 - INFO - Deposited 300 to amul's account. New balance: 2300
+2026-04-15 17:21:35,226 - INFO - deposit ended
+2026-04-15 17:21:45,353 - INFO - User selected option: 4
+2026-04-15 17:21:47,548 - INFO - Display requested for account: amul
+2026-04-15 17:22:49,457 - INFO - User selected option: 3
+2026-04-15 17:22:55,580 - INFO - Withdraw requested by amul for amount 3000
+2026-04-15 17:22:55,580 - INFO - withdraw started
+2026-04-15 17:22:55,580 - WARNING - Error occurred while withdrawing from amul's account: Insufficient funds
+2026-04-15 17:22:55,580 - INFO - withdraw ended
+2026-04-15 17:23:11,478 - INFO - User selected option: 4
+2026-04-15 17:23:13,336 - INFO - Display requested for account: amul
+2026-04-15 17:23:37,192 - INFO - User selected option: 5
+2026-04-15 17:23:37,193 - INFO - User exited the application
+2026-04-15 17:23:37,197 - INFO - BankAccount instance for amulya is being deleted
+2026-04-15 17:23:37,197 - INFO - BankAccount instance for amul is being deleted

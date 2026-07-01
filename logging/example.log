@@ -1,0 +1,6 @@
+2026-04-15 14:50:14,935 - INFO - User - userrr is trying to login
+2026-04-15 14:50:14,935 - WARNING - Login failed : userrr is not a valid user
+2026-04-15 14:50:14,936 - INFO - User - user is trying to login
+2026-04-15 14:50:14,936 - ERROR - login failed : user has entered wrong password
+2026-04-15 14:50:14,936 - INFO - User - user is trying to login
+2026-04-15 14:50:14,936 - INFO - Login successful for user - user

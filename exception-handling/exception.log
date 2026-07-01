@@ -1,0 +1,19 @@
+2026-04-15 15:12:13,981 - INFO - User attempting to withdraw 67 from account balance 0
+2026-04-15 15:12:13,982 - ERROR - Invalid balance: 0. Balance cannot be negative or zero.
+2026-04-15 15:12:13,982 - ERROR - An error occurred during withdrawal.
+Traceback (most recent call last):
+  File "c:\Users\Admin\Documents\python-practice\exception-handling\customexception.py", line 15, in withdraw
+    raise ValueError("Balance cannot be negative or zero")
+ValueError: Balance cannot be negative or zero
+2026-04-15 15:24:56,714 - INFO - User attempting to withdraw 5678 from account balance 0
+2026-04-15 15:24:56,714 - ERROR - Invalid balance: 0. Balance cannot be negative or zero.
+2026-04-15 15:24:56,715 - ERROR - error occurred: Balance cannot be negative or zero
+2026-04-15 15:30:08,214 - INFO - User attempting to withdraw 45 from account balance 23
+2026-04-15 15:30:08,214 - ERROR - Insufficient funds: Attempted to withdraw 45 with balance 23.
+2026-04-15 15:30:08,214 - CRITICAL - error occurred: Insufficient funds
+2026-04-15 15:31:44,180 - INFO - User attempting to withdraw 67 from account balance 567
+2026-04-15 15:31:44,180 - INFO - Withdrawing 67 from account balance 567
+2026-04-15 15:31:44,181 - INFO - Withdrawal successful. New balance: 500
+2026-04-15 15:31:57,780 - INFO - User attempting to withdraw 7 from account balance -7
+2026-04-15 15:31:57,780 - ERROR - Invalid balance: -7. Balance cannot be negative or zero.
+2026-04-15 15:31:57,780 - ERROR - error occurred: Balance cannot be negative or zero
